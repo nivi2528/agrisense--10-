@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}AgriSense — Home{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Sustainable Agriculture Decision Support System</h1>
+  <p class="subtitle">
+    Carbon footprint estimation, leaf disease detection, and source-attributed
+    recommendations for crop production.
+  </p>
+</section>
+
+<section class="card-grid">
+  <a href="/carbon" class="feature-card">
+    <div class="feature-icon">🌍</div>
+    <h2>Carbon Footprint Analysis</h2>
+    <p>Soil type, crop, and temperature produce a Low/Medium/High rating,
+       classified against the crop's own best/worst case, with a source
+       breakdown and targeted recommendations.</p>
+  </a>
+
+  <a href="/disease" class="feature-card {% if not disease_available %}feature-disabled{% endif %}">
+    <div class="feature-icon">🍃</div>
+    <h2>Leaf Disease Scanner</h2>
+    <p>CNN-based classification from a leaf photo, with prevention and
+       treatment guidance for each detected condition.</p>
+    {% if not disease_available %}
+      <p class="badge-warning">Not installed — see setup instructions</p>
+    {% endif %}
+  </a>
+
+  <a href="/history" class="feature-card">
+    <div class="feature-icon">📊</div>
+    <h2>History</h2>
+    <p>Analysis records and cumulative CO2e savings across sessions.</p>
+  </a>
+</section>
+{% endblock %}

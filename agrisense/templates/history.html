@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}History — AgriSense{% endblock %}
+{% block content %}
+<h1>History</h1>
+<div class="summary-strip">
+  <div class="summary-stat">
+    <span class="stat-value" id="total-saved">—</span>
+    <span class="stat-label">kg CO2e saved (cumulative)</span>
+  </div>
+  <div class="summary-stat">
+    <span class="stat-value" id="backend-name">—</span>
+    <span class="stat-label">Data backend</span>
+  </div>
+</div>
+<table class="history-table">
+  <thead>
+    <tr><th>Date</th><th>Crop</th><th>Soil</th><th>Level</th><th>Total CO2e (kg)</th><th>Dominant Source</th></tr>
+  </thead>
+  <tbody id="history-body"></tbody>
+</table>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/history.js') }}"></script>
+{% endblock %}

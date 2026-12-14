@@ -1,0 +1,86 @@
+[
+  {
+    "crop": "banana",
+    "soil_type": "Black Soil",
+    "temperature_c": 28.0,
+    "area_ha": 1.0,
+    "level": "High",
+    "total_co2_kg": 904.47,
+    "raw_total_co2_kg": 1186.93,
+    "dl_correction_ratio": 0.762,
+    "breakdown": {
+      "fertilizer_co2e_kg": 676.87,
+      "irrigation_co2e_kg": 135.7,
+      "machinery_co2e_kg": 91.9
+    },
+    "breakdown_pct": {
+      "fertilizer_co2e_kg": 74.8,
+      "irrigation_co2e_kg": 15.0,
+      "machinery_co2e_kg": 10.2
+    },
+    "dominant_source": "fertilizer",
+    "recommendations": [
+      "Switch to split/staged nitrogen application instead of one large dose \u2014 cuts N2O losses by 15-25% without losing yield.",
+      "Get a soil nutrient test before the season \u2014 most farms over-apply N relative to what the soil actually needs.",
+      "Introduce a legume in rotation (chickpea, soybean) to fix nitrogen naturally and reduce next season's fertilizer need."
+    ],
+    "carbon_credit_value": {
+      "co2e_saved_ton": 0.3445,
+      "value_usd": 2.76,
+      "value_inr": 228.78
+    },
+    "greener_alternative": {
+      "total_co2_kg": 559.93,
+      "co2e_saved_kg": 344.54
+    },
+    "scenario_range": {
+      "best_case_kg": 559.93,
+      "worst_case_kg": 943.33
+    },
+    "summary": "Banana on Black Soil at 28.0\u00b0C over 1.0 ha: 904.47 kg CO2e (High). Fertilizer accounts for 74.8% of the total. This is a high footprint for banana on Black Soil. See recommendations below.",
+    "_id": "13d32291-79be-467f-a7eb-bf9a740142c4",
+    "created_at": 1790827352.0432155
+  },
+  {
+    "crop": "banana",
+    "soil_type": "Black Soil",
+    "temperature_c": 28.0,
+    "area_ha": 1.0,
+    "level": "High",
+    "total_co2_kg": 904.47,
+    "raw_total_co2_kg": 1186.93,
+    "dl_correction_ratio": 0.762,
+    "breakdown": {
+      "fertilizer_co2e_kg": 676.87,
+      "irrigation_co2e_kg": 135.7,
+      "machinery_co2e_kg": 91.9
+    },
+    "breakdown_pct": {
+      "fertilizer_co2e_kg": 74.8,
+      "irrigation_co2e_kg": 15.0,
+      "machinery_co2e_kg": 10.2
+    },
+    "dominant_source": "fertilizer",
+    "recommendations": [
+      "Switch to split/staged nitrogen application instead of one large dose \u2014 cuts N2O losses by 15-25% without losing yield.",
+      "Get a soil nutrient test before the season \u2014 most farms over-apply N relative to what the soil actually needs.",
+      "Introduce a legume in rotation (chickpea, soybean) to fix nitrogen naturally and reduce next season's fertilizer need."
+    ],
+    "carbon_credit_value": {
+      "co2e_saved_ton": 0.3445,
+      "value_usd": 2.76,
+      "value_inr": 228.78
+    },
+    "greener_alternative": {
+      "total_co2_kg": 559.93,
+      "co2e_saved_kg": 344.54
+    },
+    "scenario_range": {
+      "best_case_kg": 559.93,
+      "worst_case_kg": 943.33
+    },
+    "summary": "Banana on Black Soil at 28.0\u00b0C over 1.0 ha: 904.47 kg CO2e (High). Fertilizer accounts for 74.8% of the total. This is a high footprint for banana on Black Soil. See recommendations below.",
+    "_id": "e997ebeb-b154-407c-a9d5-d9ddc9368961",
+    "created_at": 1790827352.2537925
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "val_accuracy": 0.9893048405647278,
+  "val_loss": 0.056554846465587616,
+  "epochs_run": 29,
+  "n_classes": 5,
+  "dataset": "synthetic (procedurally generated) \u2014 see generate_leaf_data.py"
+}

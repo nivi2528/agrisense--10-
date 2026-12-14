@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}Carbon Analysis — AgriSense{% endblock %}
+{% block content %}
+<h1>Carbon Footprint Analysis</h1>
+
+<div class="analysis-layout">
+  <form id="carbon-form" class="panel">
+    <label>Soil Type
+      <select id="soil_type" required></select>
+    </label>
+    <label>Crop
+      <select id="crop" required></select>
+    </label>
+    <label>Today's Temperature (°C)
+      <input type="number" id="temperature" value="28" step="0.5" required>
+    </label>
+    <label>Area (hectares)
+      <input type="number" id="area_ha" value="1.0" step="0.1" min="0.1" required>
+    </label>
+    <label>Irrigation Type
+      <select id="irrigation_type">
+        <option value="diesel">Diesel pump</option>
+        <option value="electric">Electric pump</option>
+        <option value="canal">Canal / gravity</option>
+        <option value="rainfed">Rainfed (no irrigation)</option>
+      </select>
+    </label>
+    <label>Tillage Practice
+      <select id="tillage">
+        <option value="conventional">Conventional</option>
+        <option value="reduced">Reduced tillage</option>
+        <option value="no_till">No-till</option>
+      </select>
+    </label>
+    <label>Organic Farming Share (0-30%)
+      <input type="number" id="organic_pct" value="0" min="0" max="0.3" step="0.05">
+    </label>
+    <button type="submit">Analyze</button>
+  </form>
+
+  <div class="panel" id="results-panel" style="display:none;">
+    <div class="level-badge" id="level-badge"></div>
+    <h2 id="total-co2"></h2>
+    <p id="summary-text" class="summary-text"></p>
+
+    <div class="chart-wrap">
+      <canvas id="breakdown-chart" width="300" height="300"></canvas>
+    </div>
+
+    <h3>Recommendations</h3>
+    <ul id="recommendations-list"></ul>
+
+    <div class="credit-box">
+      <strong>Carbon Credit Opportunity:</strong>
+      <span id="credit-text"></span>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/carbon.js') }}"></script>
+{% endblock %}

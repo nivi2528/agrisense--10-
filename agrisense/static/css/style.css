@@ -1,0 +1,178 @@
+:root {
+  --green: #2e7d32;
+  --green-light: #66bb6a;
+  --green-bg: #f1f8f2;
+  --text: #1b2a1e;
+  --muted: #5c6b5e;
+  --border: #d9e6da;
+  --warn: #e65100;
+  --danger: #c62828;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--green-bg);
+  line-height: 1.55;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+.brand { font-weight: 700; font-size: 1.2rem; color: var(--green); }
+.nav-links a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+}
+.nav-links a:hover { color: var(--green); }
+
+.container { max-width: 1000px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+.hero { text-align: center; padding: 2rem 1rem; }
+.hero h1 { color: var(--green); font-size: 2rem; margin-bottom: 0.5rem; }
+.subtitle { color: var(--muted); max-width: 600px; margin: 0 auto; }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.feature-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.feature-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+.feature-icon { font-size: 2rem; }
+.feature-card h2 { color: var(--green); font-size: 1.1rem; margin: 0.5rem 0; }
+.feature-card p { color: var(--muted); font-size: 0.92rem; }
+.feature-disabled { opacity: 0.6; }
+.badge-warning { color: var(--warn); font-weight: 600; font-size: 0.85rem; }
+
+.analysis-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+@media (max-width: 800px) { .analysis-layout { grid-template-columns: 1fr; } }
+
+.panel {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+.panel label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.panel input, .panel select {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+button[type="submit"] {
+  background: var(--green);
+  color: white;
+  border: none;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+button[type="submit"]:hover { background: #245e28; }
+button:disabled { background: #aaa; cursor: not-allowed; }
+
+.level-badge {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: white;
+}
+.level-Low { background: var(--green); }
+.level-Medium { background: var(--warn); }
+.level-High { background: var(--danger); }
+
+.summary-text { color: var(--muted); }
+.chart-wrap { max-width: 260px; margin: 1rem auto; }
+.credit-box {
+  background: var(--green-bg);
+  border: 1px dashed var(--green-light);
+  border-radius: 8px;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.notice-box {
+  background: #fff3e0;
+  border: 1px solid var(--warn);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+.notice-box pre {
+  background: #222;
+  color: #eee;
+  padding: 0.8rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+}
+
+.summary-strip { display: flex; gap: 2rem; margin: 1.5rem 0; }
+.summary-stat {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  text-align: center;
+}
+.stat-value { display: block; font-size: 1.4rem; font-weight: 700; color: var(--green); }
+.stat-label { font-size: 0.8rem; color: var(--muted); }
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.history-table th, .history-table td {
+  padding: 0.7rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+.history-table th { background: var(--green-bg); color: var(--green); }
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+  padding: 2rem 0;
+}

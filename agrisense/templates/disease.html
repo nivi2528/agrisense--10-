@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Leaf Scanner — AgriSense{% endblock %}
+{% block content %}
+<h1>Leaf Disease Scanner</h1>
+
+{% if not disease_available %}
+<div class="notice-box">
+  <strong>Disease scanner not installed.</strong>
+  <p>Run these two commands once, then restart the app:</p>
+  <pre>pip install -r requirements-disease.txt
+python3 ml/generate_leaf_data.py
+python3 ml/train_disease_model.py</pre>
+</div>
+{% endif %}
+
+<div class="analysis-layout">
+  <form id="disease-form" class="panel">
+    <label>Leaf Photo
+      <input type="file" id="image" accept="image/*" required {% if not disease_available %}disabled{% endif %}>
+    </label>
+    <img id="preview" style="display:none; max-width:100%; border-radius:8px; margin-top:1rem;">
+    <button type="submit" {% if not disease_available %}disabled{% endif %}>Scan Leaf</button>
+  </form>
+
+  <div class="panel" id="disease-results" style="display:none;">
+    <h2 id="disease-name"></h2>
+    <p id="disease-confidence"></p>
+    <p id="disease-summary"></p>
+    <h3>Prevention / Treatment</h3>
+    <ul id="disease-prevention"></ul>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/disease.js') }}"></script>
+{% endblock %}
